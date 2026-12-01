@@ -1,7 +1,7 @@
 
 ```javascript
 let variation = 0.1
-let slices = 20
+let slices = 5
 let grays = []
 let colours = [0.5, 1, 0 , 0.6, 0.7]
 let colorCount = colours.length 

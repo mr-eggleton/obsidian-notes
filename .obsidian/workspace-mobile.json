@@ -37,7 +37,9 @@
           "type": "file-explorer",
           "state": {
             "sortOrder": "alphabetical",
-            "autoReveal": false
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
           },
           "icon": "lucide-folder-closed",
           "title": "Files"
@@ -162,14 +164,25 @@
   },
   "active": "0e3d3bfb81435651",
   "lastOpenFiles": [
-    "Clippings/FrymasterFrymaster-653 Attercliffe Rd, Sheffield.md",
+    "Research tooling ideas.md",
+    "PEP-8 Styleguide/What does it include.md",
+    "Projects - Demo Project/The Best Notes You'll Ever Make.md",
+    "Projects - Demo Project/The Easiest Way to Start Taking Notes.md",
+    "Projects - Demo Project/What I Learned From Taking 15,000 Notes.md",
+    "Projects - Demo Project/Why You Should Be Taking More Notes.md",
+    "javascript stuff.md",
+    "New phone test.md",
     "Shared office idea.md",
-    "UTC Sheffield Olympic Legacy Park - Horizontal.svg",
+    "Slideshow Test.canvas",
+    "Exam Timer Spec.md",
     "experiments/Mermaid Diagrams.md",
+    "Untitled 1.md",
+    "Testing.md",
+    "Joy/Music.md",
+    "Clippings/FrymasterFrymaster-653 Attercliffe Rd, Sheffield.md",
+    "UTC Sheffield Olympic Legacy Park - Horizontal.svg",
     "Projects - Demo Project/3D printer to camera rig.md",
     "PEP-8 Styleguide/UTC OLP Python Style Guide.md",
-    "New phone test.md",
-    "Testing.md",
     "CIISec CyberEPQ/Markdown Planning Techniques.md"
   ]
 }
