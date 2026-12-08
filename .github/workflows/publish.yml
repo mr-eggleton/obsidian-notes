@@ -12,7 +12,7 @@ jobs:
   publish:
     uses: UTCSheffield/quartz-publisher/.github/workflows/publish-quartz.yml@main
     with:
-      quartz_ref: v4
+      quartz_ref: v5
     secrets:
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
       NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
