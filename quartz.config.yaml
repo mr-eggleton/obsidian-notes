@@ -1,0 +1,4 @@
+extends: default  # Inherit all Quartz defaults, only override below
+
+configuration:
+  pageTitle: "Mr Eggleton’s Garden"
